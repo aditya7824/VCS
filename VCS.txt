@@ -1,0 +1,68 @@
+1. version control
+
+2. types of vcs: local, centralised and distributed vcs
+
+3. git 
+
+4. git setup: https://git-scm.com/
+
+    A. git --version
+    B. https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
+
+5. git workflow:
+
+    A. git status
+    B. git init
+    C. git add <filename>
+    D. git commit -m "commit message"
+    E. git log
+
+6. git diff 
+
+7. git rm --cached <filename>
+
+8. github
+
+9. github setup: https://github.com/
+
+    A. create an account
+    B. SSH key setup
+    C. sign in to vscode
+
+10. create a github repository
+
+11. github workflow:
+
+    A. git remote -v
+    B. git remote add origin git@github.com:user/repo.git
+    C. git push -u origin <branchname>
+    D. git push
+
+12. clone repository: git clone repository_url
+
+13. branching in git:
+
+    A. git branch
+    B. git checkout -b <branchname>
+    C. git checkout <branchname>
+    D. git branch -m <old_name> <new_name>
+    E. git branch -d <branchname>
+    F. git branch -r
+
+14. gitignore file
+
+15. collaboration:
+
+    A. control repo access (public or private)
+    B. manage contributor access
+    C. enable collaborators to make changes
+
+16. pull requests
+
+17. fetch, pull and merge:
+
+    A. git fetch
+    B. git merge
+    C. git pull 
+
+18. resolve merge conflicts
